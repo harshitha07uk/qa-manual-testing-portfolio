@@ -6,7 +6,8 @@ Practical QA portfolio built while upskilling for QA Engineer / Software Tester 
 **Project:** Sauce Demo (e-commerce web application)
 **Testing Type:** Functional & Manual Testing
 
-- [Portfolio Summary](./Week1_QA_Portfolio_Summary.docx)
+- [Portfolio Summary](./Week1%20QA%20Portfolio%20Summary.docx)
+
 - Test Cases
 - Test Scenarios
 - Negative Test Cases
